@@ -1,7 +1,7 @@
 ## About me
 I'm Iyimide, a full-stack software engineer.
 
-I work on building tools for agents to get more meaningful work done in enterprise
+I work on building tools for agents to do more meaningful work done in enterprise
 
 
 ### Projects
