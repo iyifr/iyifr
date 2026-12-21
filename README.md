@@ -1,6 +1,7 @@
 ## About me
-I'm Iyimide, a full-stack software engineer building tools for agents to get more meaningful work done. 
-I'm also rethinking interfaces for "computer work" in the age of frontier intelligence running locally on your computer/in your browser
+I'm Iyimide, a full-stack software engineer.
+
+I work on building tools for agents to get more meaningful work done in enterprise
 
 
 ### Projects
